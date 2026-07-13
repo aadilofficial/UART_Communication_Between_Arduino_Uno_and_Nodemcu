@@ -119,15 +119,9 @@ UART_Communication_Between_Arduino_And_NodeMCU/
 
 ---
 
-## 📸 Hardware Setup
-
-> Add a photograph of your hardware setup here.
-
----
-
 ## 🎥 Project Demonstration
 
-> Add your Google Drive or YouTube video link here.
+https://drive.google.com/file/d/17mYJd4dC1hb2pBs9zcy4381BhB2YmSnT/view?usp=sharing
 
 ---
 
@@ -177,4 +171,4 @@ The project serves as a strong foundation for developing advanced IoT applicatio
 
 **Aadil Mohammed**
 
-Embedded Systems | IoT | Automotive Embedded Software
+Embedded Systems | IoT 
