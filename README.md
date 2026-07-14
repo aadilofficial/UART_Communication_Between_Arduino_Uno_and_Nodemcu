@@ -93,7 +93,6 @@ Since UART is asynchronous, no separate clock signal is required. Both devices c
               ▼
        Serial Monitor
 ```
-
 ---
 
 ## 📂 Repository Structure
